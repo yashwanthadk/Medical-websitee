@@ -1,0 +1,6 @@
+{
+  "name": "Medical Report Analyzer",
+  "description": "Understand the terminology in your blood reports in plain, non-diagnostic language with transparent review steps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
